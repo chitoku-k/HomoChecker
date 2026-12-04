@@ -2,7 +2,7 @@
     "name": "chitoku-k/homochecker",
     "description": "HomoChecker API",
     "require": {
-        "guzzlehttp/guzzle": "^8.6.0",
+        "guzzlehttp/guzzle": "^8.6.2",
         "illuminate/config": "^13.44.1",
         "illuminate/database": "^13.44.1",
         "illuminate/events": "^13.44.1",
