@@ -31,7 +31,7 @@ final class DOMValidatorService implements ValidatorServiceContract
             $xpath = new \DOMXPath($doc);
             $xpath->registerNamespace('php', 'http://php.net/xpath');
             $xpath->registerPhpFunctions();
-            $url = $xpath->evaluate('string(//meta[contains(php:functionString("strtolower", @http-equiv), "refresh")]/@content)');
+            $url = (string) $xpath->evaluate('string(//meta[contains(php:functionString("strtolower", @http-equiv), "refresh")]/@content)');
             return preg_match($this->regex, $url) ? ValidationResult::OK : false;
         } catch (\Throwable) {
             return false;
