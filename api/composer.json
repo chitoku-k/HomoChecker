@@ -2,6 +2,9 @@
     "name": "chitoku-k/homochecker",
     "description": "HomoChecker API",
     "require": {
+        "ext-dom": "*",
+        "ext-openssl": "*",
+        "ext-pdo": "*",
         "guzzlehttp/guzzle": "^8.6.2",
         "illuminate/config": "^13.45.0",
         "illuminate/database": "^13.45.0",
