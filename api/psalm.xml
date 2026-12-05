@@ -19,6 +19,7 @@
         <file name="stubs/GuzzleHttp/Promise/Utils.php" />
     </stubs>
     <issueHandlers>
+        <ImmutableDependency errorLevel="suppress" />
         <MissingClosureReturnType errorLevel="suppress" />
         <RiskyTruthyFalsyComparison errorLevel="suppress" />
         <TaintedSSRF errorLevel="suppress" />

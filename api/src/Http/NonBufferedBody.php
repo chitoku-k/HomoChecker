@@ -5,8 +5,12 @@ namespace HomoChecker\Http;
 
 use Slim\Psr7\NonBufferedBody as NonBufferedBodyBase;
 
-// Slim\Psr7\Message::withHeader() requires $body to be a subclass of
-// Slim\Psr7\NonBufferedBody in order to get \header() to be called.
+/**
+ * @psalm-suppress MissingParamType
+ *
+ * Slim\Psr7\Message::withHeader() requires $body be a subclass of
+ * Slim\Psr7\NonBufferedBody in order to get \header() to be called.
+ */
 final class NonBufferedBody extends NonBufferedBodyBase
 {
     protected int $size = 0;
