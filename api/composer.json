@@ -16,7 +16,7 @@
         "phpoption/phpoption": "^1.10.0",
         "promphp/prometheus_client_php": "^2.15.1",
         "slim/http": "^1.4.0",
-        "slim/psr7": "^1.8.1",
+        "slim/psr7": "^1.8.2",
         "slim/slim": "^4.16.1",
         "vlucas/phpdotenv": "^5.8.1"
     },
