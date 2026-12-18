@@ -23,7 +23,7 @@
     "require-dev": {
         "mockery/mockery": "^1.6.15",
         "php-cs-fixer/shim": "^3.95.33",
-        "phpunit/phpunit": "^13.5.2",
+        "phpunit/phpunit": "^13.5.4",
         "psalm/phar": "^7.36.0"
     },
     "replace": {
