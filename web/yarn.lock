@@ -1502,7 +1502,7 @@ __metadata:
     license-webpack-plugin: "npm:^4.0.2"
     riot: "npm:^10.1.7"
     rxjs: "npm:^7.8.2"
-    sass: "npm:^2.1.0"
+    sass: "npm:^2.3.0"
     sass-loader: "npm:^17.1.1"
     shufflejs: "npm:7.1.0"
     style-loader: "npm:^4.0.0"
@@ -2205,9 +2205,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"sass@npm:^2.1.0":
-  version: 2.1.0
-  resolution: "sass@npm:2.1.0"
+"sass@npm:^2.3.0":
+  version: 2.3.0
+  resolution: "sass@npm:2.3.0"
   dependencies:
     "@parcel/watcher": "npm:^2.4.1"
     chokidar: "npm:^5.0.0"
@@ -2218,7 +2218,7 @@ __metadata:
       optional: true
   bin:
     sass: sass.js
-  checksum: 10/194c0c9f1cb0f88de54bf9e8740199ae9765c6020a512269b87af2621d8f7005cb1997a9ff941c7f3d007b83298750394f93e14b48161446ce24fecd733e5a56
+  checksum: 10/d8d120516704a3bcf76f561e842fa81a3d3bc75786c6ed9fcffd65235e42338f2c0defa9dd83e5f9f4d6697389f3d33b14e465719c2c379a401a725d28062761
   languageName: node
   linkType: hard
 
