@@ -24,7 +24,7 @@
     "shufflejs": "7.1.0",
     "style-loader": "^4.0.0",
     "webpack": "^5.114.5",
-    "webpack-cli": "^7.3.4"
+    "webpack-cli": "^8.0.0"
   },
   "scripts": {
     "build": "webpack",
