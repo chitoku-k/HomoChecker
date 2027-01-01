@@ -5,7 +5,7 @@
         "ext-dom": "*",
         "ext-openssl": "*",
         "ext-pdo": "*",
-        "guzzlehttp/guzzle": "^8.8.1",
+        "guzzlehttp/guzzle": "^8.9.1",
         "illuminate/config": "^13.49.0",
         "illuminate/database": "^13.49.0",
         "illuminate/events": "^13.49.0",
